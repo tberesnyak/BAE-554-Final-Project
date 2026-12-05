@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+traces/local-reproduction-*/
+traces/rubric-user-*/
